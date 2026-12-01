@@ -1,0 +1,18 @@
+{
+  "_note": "InfoSparks share-link IDs (https://crmls.stats.10kresearch.com/infoserv/s-v1/<id>). Source: Stan's 'Market Reports for Website' Google Sheet. Total Closed Sales and Closed Volume are not used on the pages.",
+  "_metrics": ["new","active","pending","closed","total_closed","volume","dom","mos","ppsf","last","pct","price"],
+  "mls":            ["ttsVw-Hdj","ttsVO-SBr","ttsVA-4NS","ttsV3-Ij","ttsVX-XtC","ttsVz-sgI","ttsVD-Qre","ttsVL-dM4","ttsVM-iow","ttsVi-fbO","ttNZ1-MKh","ttsVW-bB9"],
+  "arcadia":        ["ttsnG-9ed","ttsVB-lQ8","ttsVd-NcU","ttsVm-9Tj","ttsV2-cHg","ttsV7-7ZU","ttsVb-5TN","ttsVZ-mlY","ttsVf-hNR","ttsVY-PtV","ttsVF-2Od","ttsVR-Jfm"],
+  "alhambra":       ["ttKPR-lo","ttKY2-rtb","ttNZu-C3s","ttKYH-aGe","ttKYO-bHi","ttKYA-qwq","ttKY3-A9f","ttKYz-n9E","ttKYL-3QC","ttKYM-n5i","ttKYU-Yc","ttKYo-tQX"],
+  "altadena":       ["ttNCv-s4v","ttNC9-79d","ttNmm-y7u","ttNm2-z48","ttNm7-AV1","ttNmZ-OTt","ttNmY-o8h","ttNmR-Ol5","ttNmO-Vnc","ttNmA-VM4","ttNmX-5Ce","ttNmD-Gfa"],
+  "monrovia":       ["ttNm5-KQD","ttNmW-SWh","ttNmo-L96","ttNme-llh","ttNm9-Kbb","ttNmc-iH9","ttNmG-svp","ttN2Y-fh7","ttN2F-yms","ttN2R-kC9","ttN2w-LXR","ttN2A-H8w"],
+  "montebello":     ["ttNhW-oq0","ttNhp-C7W","ttNho-hGB","ttNhv-m6c","ttNhe-SQu","ttNh9-ii","ttNhn-n0e","ttNhc-J5S","ttNhG-oTc","ttN2d-zJY","ttN2m-9xE","ttN22-VOZ"],
+  "monterey-park":  ["ttN23-jEC","ttN2X-ygK","ttN2z-3rX","ttN2D-Rui","ttN2L-QHg","ttN2M-x2z","ttN2i-FAO","ttN25-yUU","ttN2W-TBl","ttN2p-X4r","ttN2o-SWD","ttN2v-kIf"],
+  "pasadena":       ["ttN29-PJD","ttN2n-rF8","ttN2c-tT","ttN2G-zVc","ttNQB-W4t","ttNQm-SVQ","ttNQ2-MqM","ttNQ7-E0M","ttNQZ-pVX","ttNQf-6UA","ttNQY-Lft","ttNQF-Kud"],
+  "rosemead":       ["ttNQ3-HB1","ttNQA-AxE","ttNQX-Lzp","ttNQz-LLf","ttNQD-uML","ttNQa-FKV","ttNQ1-Qv5","ttNQJ-tOh","ttNQU-KOt","ttNQ6-hAR","ttNQx-UHf","ttNQI-1Re"],
+  "san-gabriel":    ["ttNQ9-hrr","ttNQn-xsF","ttNQG-t2N","ttN7B-4cM","ttN7d-621","ttN7m-DTB","ttN72-C2q","ttN77-ANA","ttN7Y-TCp","ttN7F-GGK","ttN7R-v0u","ttN7w-Mqz"],
+  "san-marino":     ["ttN7X-SFF","ttN7z-vtr","ttN7D-rxJ","ttN7L-MNS","ttN7M-JoJ","ttN7i-S3b","ttN75-M3C","ttN7W-UVC","ttN7p-Z9s","ttN7v-qZa","ttN7e-nOv","ttN70-dte"],
+  "south-pasadena": ["ttN7V-ofr","ttN7G-bAF","ttNTB-PZu","ttNTd-Amc","ttNTm-drE","ttNT2-m8p","ttNT7-CQG","ttNTb-plu","ttNTj-uHs","ttNTP-KHY","ttNTH-OQf","ttNTE-cED"],
+  "temple-city":    ["ttNT8-j3T","ttNTS-pUU","ttNTA-sjt","ttNTy-cWK","ttNTs-DbO","ttNTr-ISH","ttNTK-IxP","ttNT1-lMr","ttNTJ-9yK","ttNT6-NrX","ttNTx-67Y","ttNT4-3TR"],
+  "sierra-madre":   ["ttNly-tmI","ttNls-6Th","ttNlr-qBU","ttNla-8lH","ttNlJ-5zc","ttNl6-u5O","ttNlI-yIP","ttNl4-7jY","ttNlk-DwN","ttNl0-DDr","ttNlV-zlB","ttNlq-ufU"]
+}

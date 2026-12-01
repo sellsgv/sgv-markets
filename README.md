@@ -19,3 +19,7 @@ Selling SGV market report pages, served at https://reports.selling-sgv.com/
 - `temple-city/index.html`: Temple City single-family market report
 
 Data: California Regional Multiple Listing Service via InfoSparks, refreshed monthly.
+
+## Monthly refresh
+
+See `REFRESH.md`. Tools live in `tools/`: `links.json` (InfoSparks link IDs), `apply_data.py` (updates every page's data and date stamps from a month's pulled data in `tools/data/`), `stats.py` (figures for the copy), `check_pages.py` (render and sanity checks).
